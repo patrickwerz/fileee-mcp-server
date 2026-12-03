@@ -14,8 +14,8 @@ github.com/google/jsonschema-go v0.4.3 h1:/DBOLZTfDow7pe2GmaJNhltueGTtDKICi8V8p+
 github.com/google/jsonschema-go v0.4.3/go.mod h1:r5quNTdLOYEz95Ru18zA0ydNbBuYoo9tgaYcxEYhJVE=
 github.com/modelcontextprotocol/go-sdk v1.7.0 h1:yqjY2dsbKAC0LSuWZVBMrHgiG8ukXv6NRo0JiALay44=
 github.com/modelcontextprotocol/go-sdk v1.7.0/go.mod h1:dL7u98E/zjJTGzEq+j30jQ8K2k1mb6LeAH4inEcSGts=
-github.com/patrickwerz/go-fileee v0.2.2-0.20261203203448-d5abfc6d26e2 h1:x2Li0ODrBFeYWQkviS6+663cknrUTjL5u3zI1SJD0Hw=
-github.com/patrickwerz/go-fileee v0.2.2-0.20261203203448-d5abfc6d26e2/go.mod h1:Lebef2B1ToOOrccB4Up3GCaLiG5vJibLy6blc4+2ZXE=
+github.com/patrickwerz/go-fileee v0.2.2-0.20261203204427-326aec47be88 h1:PmRUL+vQ2Amb6x96rcvtLrHZ6BgAvjo6vEPLBjavqi0=
+github.com/patrickwerz/go-fileee v0.2.2-0.20261203204427-326aec47be88/go.mod h1:Lebef2B1ToOOrccB4Up3GCaLiG5vJibLy6blc4+2ZXE=
 github.com/pmezard/go-difflib v1.0.0 h1:4DBwDE0NGyQoBHbLQYPwSUPoCMWR5BEzIk/f1lZbAQM=
 github.com/pmezard/go-difflib v1.0.0/go.mod h1:iKH77koFhYxTK1pcRnkKkqfTogsbg7gZNVY4sRDYZ/4=
 github.com/pquerna/otp v1.5.0 h1:NMMR+WrmaqXU4EzdGJEE1aUUI0AMRzsp96fFFWNPwxs=
