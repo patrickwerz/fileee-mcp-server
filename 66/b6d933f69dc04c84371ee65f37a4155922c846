@@ -1,0 +1,16 @@
+go.mod
+  h_37bd91732473d8 26
+go.sum
+  h_37bd91732473d8 17-18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "66b6d933f69dc04c84371ee65f37a4155922c846",
+  "prompts": {},
+  "humans": {
+    "h_37bd91732473d8": {
+      "author": "Patrick Werz <patrick.werz@showpad.com>"
+    }
+  }
+}
